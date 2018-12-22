@@ -12,26 +12,6 @@ Gets the <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_bl
 public uint LastHashUInt32 { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property LastHashUInt32 As UInteger
-	Get
-```
-
-**C++**<br />
-``` C++
-public:
-property unsigned int LastHashUInt32 {
-	unsigned int get ();
-}
-```
-
-**F#**<br />
-``` F#
-member LastHashUInt32 : uint32 with get
-
-```
-
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">UInt32</a>

@@ -12,23 +12,6 @@ Initializes this instance for new hash computing.
 public virtual void Initialize()
 ```
 
-**VB**<br />
-``` VB
-Public Overridable Sub Initialize
-```
-
-**C++**<br />
-``` C++
-public:
-virtual void Initialize()
-```
-
-**F#**<br />
-``` F#
-abstract Initialize : unit -> unit 
-override Initialize : unit -> unit 
-```
-
 
 ## See Also
 

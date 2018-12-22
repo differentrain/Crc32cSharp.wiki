@@ -12,21 +12,6 @@ Represents errors that occur when computing CRC32c value for an byte array by us
 public enum Crc32cError
 ```
 
-**VB**<br />
-``` VB
-Public Enumeration Crc32cError
-```
-
-**C++**<br />
-``` C++
-public enum class Crc32cError
-```
-
-**F#**<br />
-``` F#
-type Crc32cError
-```
-
 
 ## Members
 &nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:Crc32cSharp.Crc32cAlgorithm.Crc32cError.S_OK">**S_OK**</td><td>0</td><td>Operation successful.</td></tr><tr><td /><td target="F:Crc32cSharp.Crc32cAlgorithm.Crc32cError.E_INVALIDARG">**E_INVALIDARG**</td><td>2147942487</td><td>One or more arguments are not valid.</td></tr></table>

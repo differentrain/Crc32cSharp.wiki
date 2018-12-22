@@ -15,31 +15,11 @@ Represents the class which provides a implementation of the CRC32c algorithm.
 public sealed class Crc32cAlgorithm : HashAlgorithm
 ```
 
-**VB**<br />
-``` VB
-Public NotInheritable Class Crc32cAlgorithm
-	Inherits HashAlgorithm
-```
-
-**C++**<br />
-``` C++
-public ref class Crc32cAlgorithm sealed : public HashAlgorithm
-```
-
-**F#**<br />
-``` F#
-[<SealedAttribute>]
-type Crc32cAlgorithm =  
-    class
-        inherit HashAlgorithm
-    end
-```
-
 The Crc32cAlgorithm type exposes the following members.
 
 
 ## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="M_Crc32cSharp_Crc32cAlgorithm__cctor">Crc32cAlgorithm</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Crc32cSharp_Crc32cAlgorithm__ctor">Crc32cAlgorithm</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Crc32cSharp_Crc32cAlgorithm__ctor">Crc32cAlgorithm</a></td><td>
 Initializes a new instance of the Crc32cAlgorithm class.</td></tr></table>&nbsp;
 <a href="#crc32calgorithm-class">Back to Top</a>
 
@@ -52,7 +32,7 @@ Gets the <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_bl
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Crc32cSharp_Crc32cAlgorithm_ComputeCrc32c">ComputeCrc32c</a></td><td>
 Hashes an array of data with CRC32C algorithm.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_Crc32cSharp_Crc32cAlgorithm_ComputeCrc32cEx">ComputeCrc32cEx</a></td><td>
 Hashes an array of data with CRC32C algorithm.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Crc32cSharp_Crc32cAlgorithm_Initialize">Initialize</a></td><td>
-Initializes this instance for new hash computing.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="M_Crc32cSharp_Crc32cAlgorithm_Main">Main</a></td><td /></tr></table>&nbsp;
+Initializes this instance for new hash computing.</td></tr></table>&nbsp;
 <a href="#crc32calgorithm-class">Back to Top</a>
 
 ## Thread Safety

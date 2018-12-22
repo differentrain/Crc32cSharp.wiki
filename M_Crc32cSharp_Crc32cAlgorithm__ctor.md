@@ -12,22 +12,6 @@ Initializes a new instance of the <a href="T_Crc32cSharp_Crc32cAlgorithm">Crc32c
 public Crc32cAlgorithm()
 ```
 
-**VB**<br />
-``` VB
-Public Sub New
-```
-
-**C++**<br />
-``` C++
-public:
-Crc32cAlgorithm()
-```
-
-**F#**<br />
-``` F#
-new : unit -> Crc32cAlgorithm
-```
-
 
 ## See Also
 

@@ -17,27 +17,6 @@ public static Crc32cAlgorithm.Crc32cError ComputeCrc32cEx(
 )
 ```
 
-**VB**<br />
-``` VB
-
-```
-
-**C++**<br />
-``` C++
-public:
-static Crc32cAlgorithm.Crc32cError ComputeCrc32cEx(
-	[InAttribute] unsigned char* buffer, 
-	int count, 
-	[InAttribute] [OutAttribute] unsigned int* hashValue, 
-	int reversed
-)
-```
-
-**F#**<br />
-``` F#
-
-```
-
 
 #### Parameters
 &nbsp;<dl><dt>buffer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a>*<br />A pointer to the data array.</dd><dt>count</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The number of elements in the array.</dd><dt>hashValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">System.UInt32</a>*<br />A pointer to a <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">UInt32</a> receives the CRC32C hash.</dd><dt>reversed</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Indicates that whether the *hashValue* should be reversed.</dd></dl>
